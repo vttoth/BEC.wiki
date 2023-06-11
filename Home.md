@@ -28,4 +28,4 @@ N=   737, t=         40, E=  -0.005456, P=          4
 N=   738, t=         50, E=  -0.005449, P=          4
 ```
 
-For specific instructions, see the readme file that accompanies the archive.
+For additional specific instructions, see the readme file that accompanies the archive and the comments in the code, specifically in `parameters3.h`.
